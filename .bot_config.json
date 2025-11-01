@@ -1,0 +1,31 @@
+{
+  "models": [
+    {
+      "name": "iPhone 17 Pro Max 256GB Silver SIM-Free",
+      "part_number": "MFY84J/A",
+      "model_type": "iPhone 17 Pro Max",
+      "capacity": "256GB",
+      "color": "Silver"
+    },
+    {
+      "name": "iPhone 17 Pro Max 256GB Cosmic Orange SIM-Free",
+      "part_number": "MFY94J/A",
+      "model_type": "iPhone 17 Pro Max",
+      "capacity": "256GB",
+      "color": "Cosmic Orange"
+    }
+  ],
+  "location": {
+    "city_key": "tokyo",
+    "city_name": "東京 (Tokyo)",
+    "postcodes": [
+      "150-0001",
+      "100-0005",
+      "160-0022"
+    ]
+  },
+  "settings": {
+    "check_interval": 30,
+    "sim_type": "SIM-Free"
+  }
+}

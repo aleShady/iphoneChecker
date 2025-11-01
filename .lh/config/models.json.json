@@ -1,0 +1,42 @@
+{
+    "sourceFile": "config/models.json",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 6,
+            "patches": [
+                {
+                    "date": 1761731540454,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1761733241893,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,28 +1,21 @@\n {\r\n   \"iphone_models\": [\r\n     {\r\n-      \"name\": \"iPhone 16 Pro Max 256GB Natural Titanium\",\r\n-      \"apple_part_number\": \"MYW53J/A\",\r\n-      \"yodobashi_url\": \"https://www.yodobashi.com/product/...\",\r\n-      \"bic_camera_url\": \"https://www.biccamera.com/bc/item/...\"\r\n-    },\r\n-    {\r\n-      \"name\": \"iPhone 16 Pro Max 256GB Desert Titanium\",\r\n-      \"apple_part_number\": \"MYW63J/A\",\r\n-      \"yodobashi_url\": null,\r\n-      \"bic_camera_url\": null\r\n-    },\r\n-    {\r\n-      \"name\": \"iPhone 16 Pro 128GB Natural Titanium\",\r\n-      \"apple_part_number\": \"MYW03J/A\",\r\n-      \"yodobashi_url\": null,\r\n-      \"bic_camera_url\": null\r\n+      \"name\": \"iPhone 17 Pro 256GB Cosmic Orange SIM-Free\",\r\n+      \"apple_part_number\": \"MFY94J/A\",\r\n+      \"part_number\": \"MFY94J/A\",\r\n+      \"color\": \"Cosmic Orange\",\r\n+      \"capacity\": \"256GB\",\r\n+      \"sim_type\": \"SIM-Free\"\r\n     }\r\n   ],\r\n   \"apple_stores\": [\r\n     {\"name\": \"Tokyo Shibuya\", \"id\": \"R462\"},\r\n     {\"name\": \"Tokyo Marunouchi\", \"id\": \"R120\"},\r\n     {\"name\": \"Tokyo Shinjuku\", \"id\": \"R448\"},\r\n-    {\"name\": \"Osaka Shinsaibashi\", \"id\": \"R478\"}\r\n+    {\"name\": \"Osaka Shinsaibashi\", \"id\": \"R478\"},\r\n+    {\"name\": \"Kyoto\", \"id\": \"R479\"},\r\n+    {\"name\": \"Fukuoka\", \"id\": \"R508\"},\r\n+    {\"name\": \"Nagoya Sakae\", \"id\": \"R507\"}\r\n   ]\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1761734294196,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -6,8 +6,16 @@\n       \"part_number\": \"MFY94J/A\",\r\n       \"color\": \"Cosmic Orange\",\r\n       \"capacity\": \"256GB\",\r\n       \"sim_type\": \"SIM-Free\"\r\n+    },\r\n+    {\r\n+      \"name\": \"iPhone 17 Pro 256GB Cosmic Orange SIM-Free\",\r\n+      \"apple_part_number\": \"MFY94J/A\",\r\n+      \"part_number\": \"MFY94J/A\",\r\n+      \"color\": \"Silver\",\r\n+      \"capacity\": \"256GB\",\r\n+      \"sim_type\": \"SIM-Free\"\r\n     }\r\n   ],\r\n   \"apple_stores\": [\r\n     {\"name\": \"Tokyo Shibuya\", \"id\": \"R462\"},\r\n"
+                },
+                {
+                    "date": 1761734350433,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -0,0 +1,21 @@\n+{\r\n+  \"iphone_models\": [\r\n+    {\r\n+      \"name\": \"iPhone 17 Pro 256GB Cosmic Orange SIM-Free\",\r\n+      \"apple_part_number\": \"MFY94J/A\",\r\n+      \"part_number\": \"MFY94J/A\",\r\n+      \"color\": \"Silver\",\r\n+      \"capacity\": \"256GB\",\r\n+      \"sim_type\": \"SIM-Free\"\r\n+    }\r\n+  ],\r\n+  \"apple_stores\": [\r\n+    {\"name\": \"Tokyo Shibuya\", \"id\": \"R462\"},\r\n+    {\"name\": \"Tokyo Marunouchi\", \"id\": \"R120\"},\r\n+    {\"name\": \"Tokyo Shinjuku\", \"id\": \"R448\"},\r\n+    {\"name\": \"Osaka Shinsaibashi\", \"id\": \"R478\"},\r\n+    {\"name\": \"Kyoto\", \"id\": \"R479\"},\r\n+    {\"name\": \"Fukuoka\", \"id\": \"R508\"},\r\n+    {\"name\": \"Nagoya Sakae\", \"id\": \"R507\"}\r\n+  ]\r\n+}\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1761734504921,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -9,42 +9,14 @@\n       \"sim_type\": \"SIM-Free\"\r\n     }\r\n   ],\r\n   \"apple_stores\": [\r\n+    \r\n     {\"name\": \"Tokyo Shibuya\", \"id\": \"R462\"},\r\n     {\"name\": \"Tokyo Marunouchi\", \"id\": \"R120\"},\r\n     {\"name\": \"Tokyo Shinjuku\", \"id\": \"R448\"},\r\n     {\"name\": \"Osaka Shinsaibashi\", \"id\": \"R478\"},\r\n     {\"name\": \"Kyoto\", \"id\": \"R479\"},\r\n     {\"name\": \"Fukuoka\", \"id\": \"R508\"},\r\n     {\"name\": \"Nagoya Sakae\", \"id\": \"R507\"}\r\n   ]\r\n-}\n-{\r\n-  \"iphone_models\": [\r\n-    {\r\n-      \"name\": \"iPhone 17 Pro 256GB Cosmic Orange SIM-Free\",\r\n-      \"apple_part_number\": \"MFY94J/A\",\r\n-      \"part_number\": \"MFY94J/A\",\r\n-      \"color\": \"Cosmic Orange\",\r\n-      \"capacity\": \"256GB\",\r\n-      \"sim_type\": \"SIM-Free\"\r\n-    },\r\n-    {\r\n-      \"name\": \"iPhone 17 Pro 256GB Cosmic Orange SIM-Free\",\r\n-      \"apple_part_number\": \"MFY94J/A\",\r\n-      \"part_number\": \"MFY94J/A\",\r\n-      \"color\": \"Silver\",\r\n-      \"capacity\": \"256GB\",\r\n-      \"sim_type\": \"SIM-Free\"\r\n-    }\r\n-  ],\r\n-  \"apple_stores\": [\r\n-    {\"name\": \"Tokyo Shibuya\", \"id\": \"R462\"},\r\n-    {\"name\": \"Tokyo Marunouchi\", \"id\": \"R120\"},\r\n-    {\"name\": \"Tokyo Shinjuku\", \"id\": \"R448\"},\r\n-    {\"name\": \"Osaka Shinsaibashi\", \"id\": \"R478\"},\r\n-    {\"name\": \"Kyoto\", \"id\": \"R479\"},\r\n-    {\"name\": \"Fukuoka\", \"id\": \"R508\"},\r\n-    {\"name\": \"Nagoya Sakae\", \"id\": \"R507\"}\r\n-  ]\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1761735161763,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,10 +1,10 @@\n {\r\n   \"iphone_models\": [\r\n-    {\r\n-      \"name\": \"iPhone 17 Pro 256GB Cosmic Orange SIM-Free\",\r\n-      \"apple_part_number\": \"MFY94J/A\",\r\n-      \"part_number\": \"MFY94J/A\",\r\n+   {\r\n+      \"name\": \"iPhone 17 Pro Max 256GB Silver SIM-Free\",\r\n+      \"apple_part_number\": \"MFY84J/A\",\r\n+      \"part_number\": \"MFY84J/A\",\r\n       \"color\": \"Silver\",\r\n       \"capacity\": \"256GB\",\r\n       \"sim_type\": \"SIM-Free\"\r\n     }\r\n"
+                },
+                {
+                    "date": 1761735173013,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -8,15 +8,14 @@\n       \"capacity\": \"256GB\",\r\n       \"sim_type\": \"SIM-Free\"\r\n     }\r\n   ],\r\n-  \"apple_stores\": [\r\n-    \r\n+   \"apple_stores\": [\r\n+    {\"name\": \"Omotesando\", \"id\": \"R224\"},\r\n     {\"name\": \"Tokyo Shibuya\", \"id\": \"R462\"},\r\n     {\"name\": \"Tokyo Marunouchi\", \"id\": \"R120\"},\r\n     {\"name\": \"Tokyo Shinjuku\", \"id\": \"R448\"},\r\n     {\"name\": \"Osaka Shinsaibashi\", \"id\": \"R478\"},\r\n     {\"name\": \"Kyoto\", \"id\": \"R479\"},\r\n-    {\"name\": \"Fukuoka\", \"id\": \"R508\"},\r\n-    {\"name\": \"Nagoya Sakae\", \"id\": \"R507\"}\r\n+    {\"name\": \"Fukuoka\", \"id\": \"R508\"}\r\n   ]\r\n }\n\\ No newline at end of file\n"
+                }
+            ],
+            "date": 1761731540454,
+            "name": "Commit-0",
+            "content": "{\r\n  \"iphone_models\": [\r\n    {\r\n      \"name\": \"iPhone 16 Pro Max 256GB Natural Titanium\",\r\n      \"apple_part_number\": \"MYW53J/A\",\r\n      \"yodobashi_url\": \"https://www.yodobashi.com/product/...\",\r\n      \"bic_camera_url\": \"https://www.biccamera.com/bc/item/...\"\r\n    },\r\n    {\r\n      \"name\": \"iPhone 16 Pro Max 256GB Desert Titanium\",\r\n      \"apple_part_number\": \"MYW63J/A\",\r\n      \"yodobashi_url\": null,\r\n      \"bic_camera_url\": null\r\n    },\r\n    {\r\n      \"name\": \"iPhone 16 Pro 128GB Natural Titanium\",\r\n      \"apple_part_number\": \"MYW03J/A\",\r\n      \"yodobashi_url\": null,\r\n      \"bic_camera_url\": null\r\n    }\r\n  ],\r\n  \"apple_stores\": [\r\n    {\"name\": \"Tokyo Shibuya\", \"id\": \"R462\"},\r\n    {\"name\": \"Tokyo Marunouchi\", \"id\": \"R120\"},\r\n    {\"name\": \"Tokyo Shinjuku\", \"id\": \"R448\"},\r\n    {\"name\": \"Osaka Shinsaibashi\", \"id\": \"R478\"}\r\n  ]\r\n}"
+        }
+    ]
+}

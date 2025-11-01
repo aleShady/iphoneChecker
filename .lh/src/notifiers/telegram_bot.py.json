@@ -1,0 +1,18 @@
+{
+    "sourceFile": "src/notifiers/telegram_bot.py",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 0,
+            "patches": [
+                {
+                    "date": 1761731589687,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                }
+            ],
+            "date": 1761731589687,
+            "name": "Commit-0",
+            "content": "import os\r\nfrom telegram import Bot\r\nfrom telegram.error import TelegramError\r\nfrom typing import List, Dict\r\n\r\nclass TelegramNotifier:\r\n    \"\"\"Gestore notifiche Telegram\"\"\"\r\n    \r\n    def __init__(self, token: str, chat_id: str):\r\n        self.bot = Bot(token=token)\r\n        self.chat_id = chat_id\r\n    \r\n    async def send_message(self, message: str):\r\n        \"\"\"Invia un messaggio semplice\"\"\"\r\n        try:\r\n            await self.bot.send_message(chat_id=self.chat_id, text=message, parse_mode='HTML')\r\n            return True\r\n        except TelegramError as e:\r\n            print(f\"❌ Errore Telegram: {e}\")\r\n            return False\r\n    \r\n    async def send_availability_alert(self, available_models: List[Dict]):\r\n        \"\"\"Invia alert formattato per modelli disponibili\"\"\"\r\n        if not available_models:\r\n            return\r\n        \r\n        message = \"🚨 <b>IPHONE DISPONIBILI!</b> 🚨\\n\\n\"\r\n        \r\n        for item in available_models:\r\n            message += f\"📱 <b>{item['model']}</b>\\n\"\r\n            message += f\"📍 {item['store']} ({item['city']})\\n\"\r\n            message += f\"⏱️ {item['pickup_quote']}\\n\"\r\n            message += f\"🔗 Part: {item['part_number']}\\n\\n\"\r\n        \r\n        message += f\"🕐 Controllato: {available_models[0].get('checked_at', 'N/A')}\"\r\n        \r\n        await self.send_message(message)\r\n    \r\n    async def send_startup_message(self):\r\n        \"\"\"Messaggio di avvio bot\"\"\"\r\n        message = \"✅ <b>Bot Avviato!</b>\\n\\n📡 Monitoraggio iPhone attivo...\"\r\n        await self.send_message(message)"
+        }
+    ]
+}

@@ -1,0 +1,26 @@
+{
+    "sourceFile": "requirements.txt",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 2,
+            "patches": [
+                {
+                    "date": 1761731459613,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1761739348451,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -5,5 +5,6 @@\n python-dotenv==1.0.0\r\n fake-useragent==1.4.0\r\n lxml==4.9.3\r\n aiohttp==3.9.1\r\n-playwright==1.40.0\n\\ No newline at end of file\n+playwright==1.40.0\r\n+webdriver-manager>=4.0.1\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1761739692329,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -6,5 +6,6 @@\n fake-useragent==1.4.0\r\n lxml==4.9.3\r\n aiohttp==3.9.1\r\n playwright==1.40.0\r\n-webdriver-manager>=4.0.1\n\\ No newline at end of file\n+webdriver-manager>=4.0.1\r\n+undetected-chromedriver>=3.5.4\n\\ No newline at end of file\n"
+                }
+            ],
+            "date": 1761731459613,
+            "name": "Commit-0",
+            "content": "requests==2.31.0\r\nbeautifulsoup4==4.12.2\r\nselenium==4.15.2\r\npython-telegram-bot==20.7\r\npython-dotenv==1.0.0\r\nfake-useragent==1.4.0\r\nlxml==4.9.3\r\naiohttp==3.9.1\r\nplaywright==1.40.0"
+        }
+    ]
+}
